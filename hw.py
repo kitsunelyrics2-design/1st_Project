@@ -1,0 +1,6 @@
+age=input("How old are you?  ")
+name=input("What is your name?  ")
+favBeach=input("What is your favorite beach?  ")
+print("=" * 18)
+print("Hey, "+name+"! Did you know that my favorite beach is also "+favBeach+"!\nAlso you are older than me by only 3 years, cause I am "+str(int(age) - 3)+"!")
+print("=" * 18)
